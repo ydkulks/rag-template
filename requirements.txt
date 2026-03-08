@@ -1,0 +1,9 @@
+fastmcp>=2.0.0
+sentence-transformers>=2.2.0
+psycopg2-binary>=2.9.9
+python-dotenv>=1.0.0
+pyyaml>=6.0.1
+pandas>=2.0.0
+numpy>=1.24.0
+tiktoken>=0.5.0
+pydantic-settings>=2.0.0

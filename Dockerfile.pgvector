@@ -1,0 +1,6 @@
+FROM pgvector/pgvector:pg16
+
+WORKDIR /docker-entrypoint-initdb.d
+
+COPY scripts/init-db.sh /docker-entrypoint-initdb.d/init-db.sh
+RUN chmod +x /docker-entrypoint-initdb.d/init-db.sh

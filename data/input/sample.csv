@@ -1,0 +1,6 @@
+title,content,category
+Introduction to Python,Python is a high-level programming language known for its simplicity and readability. It supports multiple programming paradigms including procedural, object-oriented, and functional programming.,programming
+Data Science Overview,Data science combines statistics, programming, and domain expertise to extract insights from data. It involves data cleaning, analysis, visualization, and machine learning.,data-science
+Web Development,Web development involves creating websites and web applications. Frontend development focuses on user interfaces while backend development handles server-side logic.,programming
+Machine Learning,Machine learning is a subset of artificial intelligence that enables systems to learn from data. Common algorithms include regression, classification, clustering, and neural networks.,ai
+Natural Language Processing,Natural Language Processing (NLP) deals with enabling computers to understand human language. Applications include sentiment analysis, translation, and chatbots.,ai
